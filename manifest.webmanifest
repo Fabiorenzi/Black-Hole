@@ -1,0 +1,9 @@
+{
+  "name": "Relativistic Black Hole",
+  "short_name": "Black Hole",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#02030a",
+  "theme_color": "#03040a",
+  "icons": []
+}
